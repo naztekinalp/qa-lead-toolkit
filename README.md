@@ -3,12 +3,17 @@
 > Everything a modern QA Lead needs in one place.
 
 ![Toolkit](https://img.shields.io/badge/for-QA%20Leads-green)
+![License](https://img.shields.io/badge/license-MIT-blue)
 
 Practical templates, checklists, metrics guides, and process documents for leading quality in product teams.
 
 Includes AI-native practices and release ownership patterns used by a QA Lead & Project Manager.
 
 ---
+
+## Screenshots
+
+![Release Checklist](screenshots/release-checklist.svg)
 
 ![Checklist](screenshots/checklist.svg)
 
@@ -26,6 +31,19 @@ Includes AI-native practices and release ownership patterns used by a QA Lead & 
 ## How to use
 
 Copy the templates into your Notion, Confluence, or Google Docs and customize them for your team.
+
+## Example: Release Checklist
+
+Before every release:
+
+- [ ] Critical and high bugs closed or accepted
+- [ ] Coverage on critical paths ≥ 80%
+- [ ] Performance and security checks green
+- [ ] Open risks reviewed with product & engineering
+- [ ] Stakeholder summary prepared
+- [ ] Rollback plan ready
+
+Use `/checklists/release.md` as the starting point.
 
 ## Structure
 

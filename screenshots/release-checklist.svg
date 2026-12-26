@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="500" viewBox="0 0 900 500">
+  <rect width="900" height="500" fill="#0f172a"/>
+  <text x="40" y="50" font-family="system-ui" font-size="22" font-weight="700" fill="#f8fafc">Release Checklist</text>
+  <text x="40" y="100" font-family="system-ui" font-size="16" fill="#22c55e">✓ Critical bugs closed</text>
+  <text x="40" y="140" font-family="system-ui" font-size="16" fill="#22c55e">✓ Coverage ≥ 80% on critical paths</text>
+  <text x="40" y="180" font-family="system-ui" font-size="16" fill="#22c55e">✓ Performance tests green</text>
+  <text x="40" y="220" font-family="system-ui" font-size="16" fill="#eab308">□ High risks reviewed & accepted</text>
+  <text x="40" y="260" font-family="system-ui" font-size="16" fill="#22c55e">✓ Stakeholder summary prepared</text>
+  <text x="40" y="300" font-family="system-ui" font-size="16" fill="#22c55e">✓ Rollback plan documented</text>
+  <text x="40" y="360" font-family="system-ui" font-size="16" fill="#94a3b8">Status: Ready for Conditional GO</text>
+</svg>
