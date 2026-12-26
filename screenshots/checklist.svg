@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="300" viewBox="0 0 800 300">
+  <rect width="800" height="300" fill="#0f172a"/>
+  <text x="40" y="40" fill="#e2e8f0" font-size="20" font-family="system-ui">Release Checklist</text>
+  <text x="40" y="100" fill="#22c55e" font-size="16" font-family="system-ui">✓ Critical bugs = 0</text>
+  <text x="40" y="140" fill="#22c55e" font-size="16" font-family="system-ui">✓ High risks reviewed</text>
+  <text x="40" y="180" fill="#f59e0b" font-size="16" font-family="system-ui">○ Coverage on critical paths ≥ 75%</text>
+  <text x="40" y="220" fill="#22c55e" font-size="16" font-family="system-ui">✓ Release Light reviewed</text>
+</svg>
