@@ -1,23 +1,23 @@
 # QA Lead Toolkit
 
-> Practical tools for leading quality in product teams.
+<p align="center">
+  <img src="https://img.shields.io/badge/for-QA%20Leads-green" alt="For QA Leads">
+  <img src="https://img.shields.io/badge/license-MIT-blue" alt="License">
+</p>
 
-![Toolkit](https://img.shields.io/badge/for-QA%20Leads-green)
-![License](https://img.shields.io/badge/license-MIT-blue)
+<p align="center">
+  <strong>Practical tools for leading quality in product teams.</strong>
+</p>
+
+---
 
 A collection of templates, checklists, metrics guides, and process documents used by a QA Lead & Project Manager who owns both quality and delivery.
 
 Includes AI-native practices and release ownership patterns that have been applied in real teams.
 
----
+![Checklist](screenshots/checklist-professional.jpg)
 
-## Screenshots
-
-![Professional Checklist](screenshots/checklist-professional.jpg)
-
----
-
-## What's included
+## What's Included
 
 - Test Strategy template
 - Release checklist
@@ -26,7 +26,7 @@ Includes AI-native practices and release ownership patterns that have been appli
 - Onboarding and process guides
 - AI-assisted QA practices
 
-## How to use
+## How to Use
 
 Copy the templates into Notion, Confluence, or Google Docs and adapt them to your team.
 
@@ -50,7 +50,7 @@ Start with `/checklists/release.md` and `/templates/test-strategy.md`.
 - `/docs` — guides and explanations
 - `/examples` — real usage examples
 
-## Who it's for
+## Who It's For
 
 - QA Leads and Quality Managers
 - Engineering Managers who own quality outcomes
@@ -61,6 +61,10 @@ Start with `/checklists/release.md` and `/templates/test-strategy.md`.
 - Additional templates (incident response, hiring, onboarding)
 - AI-augmented versions of the core templates
 - Metrics dashboard examples
+
+## License
+
+MIT
 
 ---
 
