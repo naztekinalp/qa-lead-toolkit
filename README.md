@@ -10,6 +10,10 @@ Includes AI-native practices and release ownership patterns used by a QA Lead & 
 
 ---
 
+![Checklist](screenshots/checklist.svg)
+
+---
+
 ## What's included
 
 - Test Strategy template
@@ -28,6 +32,8 @@ Copy the templates into your Notion, Confluence, or Google Docs and customize th
 - `/templates` — Ready-to-use documents
 - `/checklists` — Operational checklists
 - `/docs` — Guides and explanations
+- `/examples` — Real usage examples
+- `/screenshots` — Visuals
 
 ## Quick Start
 
