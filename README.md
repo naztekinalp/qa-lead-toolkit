@@ -1,21 +1,19 @@
 # QA Lead Toolkit
 
-> Everything a modern QA Lead needs in one place.
+> Practical tools for leading quality in product teams.
 
 ![Toolkit](https://img.shields.io/badge/for-QA%20Leads-green)
 ![License](https://img.shields.io/badge/license-MIT-blue)
 
-Practical templates, checklists, metrics guides, and process documents for leading quality in product teams.
+A collection of templates, checklists, metrics guides, and process documents used by a QA Lead & Project Manager who owns both quality and delivery.
 
-Includes AI-native practices and release ownership patterns used by a QA Lead & Project Manager.
+Includes AI-native practices and release ownership patterns that have been applied in real teams.
 
 ---
 
 ## Screenshots
 
-![Release Checklist](screenshots/release-checklist.svg)
-
-![Checklist](screenshots/checklist.svg)
+![Professional Checklist](screenshots/checklist-professional.jpg)
 
 ---
 
@@ -24,54 +22,47 @@ Includes AI-native practices and release ownership patterns used by a QA Lead & 
 - Test Strategy template
 - Release checklist
 - Metrics & KPI guide
-- Process recommendations
 - Risk assessment templates
+- Onboarding and process guides
 - AI-assisted QA practices
 
 ## How to use
 
-Copy the templates into your Notion, Confluence, or Google Docs and customize them for your team.
+Copy the templates into Notion, Confluence, or Google Docs and adapt them to your team.
 
 ## Example: Release Checklist
 
 Before every release:
 
-- [ ] Critical and high bugs closed or accepted
-- [ ] Coverage on critical paths ≥ 80%
-- [ ] Performance and security checks green
-- [ ] Open risks reviewed with product & engineering
-- [ ] Stakeholder summary prepared
-- [ ] Rollback plan ready
+- Critical and high bugs closed or explicitly accepted
+- Coverage on critical paths ≥ 80%
+- Performance and security checks green
+- Open risks reviewed with product and engineering
+- Stakeholder summary prepared
+- Rollback plan ready
 
-Use `/checklists/release.md` as the starting point.
+Start with `/checklists/release.md` and `/templates/test-strategy.md`.
 
 ## Structure
 
-- `/templates` — Ready-to-use documents
-- `/checklists` — Operational checklists
-- `/docs` — Guides and explanations
-- `/examples` — Real usage examples
-- `/screenshots` — Visuals
-
-## Quick Start
-
-1. Start with `/templates/test-strategy.md`
-2. Use `/checklists/release.md` before every release
-3. Track metrics from `/docs/metrics.md`
-
-## Roadmap
-
-- [ ] More templates (incident response, hiring, onboarding)
-- [ ] Metrics dashboard examples
-- [ ] AI-augmented versions of the templates
-- [ ] Community contributions
+- `/templates` — ready-to-use documents
+- `/checklists` — operational checklists
+- `/docs` — guides and explanations
+- `/examples` — real usage examples
 
 ## Who it's for
 
 - QA Leads and Quality Managers
-- Engineering Managers who own quality
+- Engineering Managers who own quality outcomes
 - Teams building or maturing their quality process
+
+## Roadmap
+
+- Additional templates (incident response, hiring, onboarding)
+- AI-augmented versions of the core templates
+- Metrics dashboard examples
 
 ---
 
-**Created by Naz Tekinalp** — Practical tools for leading quality.
+**Naz Tekinalp**  
+Practical tools for leading quality and delivery.
