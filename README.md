@@ -6,6 +6,8 @@
 
 Practical templates, checklists, metrics guides, and process documents for leading quality in product teams.
 
+Includes AI-native practices and release ownership patterns used by a QA Lead & Project Manager.
+
 ---
 
 ## What's included
@@ -15,6 +17,7 @@ Practical templates, checklists, metrics guides, and process documents for leadi
 - Metrics & KPI guide
 - Process recommendations
 - Risk assessment templates
+- AI-assisted QA practices
 
 ## How to use
 
@@ -25,6 +28,12 @@ Copy the templates into your Notion, Confluence, or Google Docs and customize th
 - `/templates` — Ready-to-use documents
 - `/checklists` — Operational checklists
 - `/docs` — Guides and explanations
+
+## Quick Start
+
+1. Start with `/templates/test-strategy.md`
+2. Use `/checklists/release.md` before every release
+3. Track metrics from `/docs/metrics.md`
 
 ## Roadmap
 
